@@ -202,6 +202,9 @@
   <data name="COMMONCODE_IMAGING_CODECS_HTML" xml:space="preserve">
     <value>Html</value>
   </data>
+  <data name="COMMONCODE_IMAGING_CODECS_TXT" xml:space="preserve">
+    <value>Txt</value>
+  </data>
   <data name="COMMONCODE_IMAGING_CODECS_PPTX" xml:space="preserve">
     <value>Pptx</value>
   </data>
@@ -715,5 +718,8 @@
   </data>
   <data name="DICOMVIEWERDEMO_CUSTOM_VOI_LUT" xml:space="preserve">
     <value>Custom VOI LUT...</value>
+  </data>
+  <data name="DICOMVIEWERDEMO_ERROR_ALT1" xml:space="preserve">
+    <value>Error</value>
   </data>
 </root>

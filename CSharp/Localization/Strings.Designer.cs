@@ -633,6 +633,15 @@ namespace DicomViewerDemo.Localization {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Txt.
+        /// </summary>
+        internal static string COMMONCODE_IMAGING_CODECS_TXT {
+            get {
+                return ResourceManager.GetString("COMMONCODE_IMAGING_CODECS_TXT", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to WMF Files|*.wmf.
         /// </summary>
         internal static string COMMONCODE_IMAGING_CODECS_WMF_FILESWMF {
@@ -1626,6 +1635,15 @@ namespace DicomViewerDemo.Localization {
         internal static string DICOMVIEWERDEMO_ERROR {
             get {
                 return ResourceManager.GetString("DICOMVIEWERDEMO_ERROR", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Error.
+        /// </summary>
+        internal static string DICOMVIEWERDEMO_ERROR_ALT1 {
+            get {
+                return ResourceManager.GetString("DICOMVIEWERDEMO_ERROR_ALT1", resourceCulture);
             }
         }
         

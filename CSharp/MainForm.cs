@@ -299,9 +299,10 @@ namespace DicomViewerDemo
             compositeTool.ActiveTool = _dicomViewerTool;
             imageViewer1.VisualTool = compositeTool;
 #else
-            CompositeVisualTool compositeTool = new CompositeVisualTool(_dicomAnnotatedViewerTool, magnifierTool);
-            compositeTool.ActiveTool = _dicomAnnotatedViewerTool;
-            imageViewer1.VisualTool = compositeTool;
+            CompositeVisualTool compositeVisualTool = new CompositeVisualTool(_dicomAnnotatedViewerTool, magnifierTool);
+            compositeVisualTool.ActiveTool = _dicomAnnotatedViewerTool;
+            compositeVisualTool.ImageLoadingException += CompositeVisualTool_ImageLoadingException;
+            imageViewer1.VisualTool = compositeVisualTool;
 #endif
             annotationsToolStrip1.Viewer = imageViewer1;
             imageViewer1.IsFastScrollingEnabled = false;
@@ -3185,6 +3186,7 @@ namespace DicomViewerDemo
 
         #endregion
 
+
         /// <summary>
         /// Subscribes to the event of image collection.
         /// </summary>
@@ -3228,6 +3230,14 @@ namespace DicomViewerDemo
             ImageCollection images = new ImageCollection();
             images.AddRange(seriesImages);
             return images;
+        }
+
+        /// <summary>
+        /// Handles the ImageLoadingException event of CompositeVisualTool object.
+        /// </summary>
+        private void CompositeVisualTool_ImageLoadingException(object sender, ExceptionEventArgs e)
+        {
+            MessageBox.Show(e.Exception.Message, DicomViewerDemo.Localization.Strings.DICOMVIEWERDEMO_ERROR_ALT1);
         }
 
         #endregion
